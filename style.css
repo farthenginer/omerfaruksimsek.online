@@ -8,6 +8,10 @@ body
     display: flex;
     flex-direction: row;
     align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding: 40px 20px;
 }
 
 .Intro
@@ -15,7 +19,7 @@ body
     display: flex;
     justify-content: left;
     flex-direction: column;
-    align-items: left;
+    align-items: flex-start;
 }
 .omer
 {
@@ -48,6 +52,7 @@ body
 .cards {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     gap: 15px;
     padding: 0;
     margin-top: -10px;
@@ -81,6 +86,7 @@ body
 .card:hover h3 {
     color: white;
 }
+/*
 .hr01
 {
     border: none;
@@ -89,13 +95,14 @@ body
     background-image: radial-gradient(circle, var(--color-primary-hover) 1.5px, transparent 1.5px);
     background-size: 12px 3px;
     background-repeat: repeat-x;
-}
+}*/
 .Projects
 {
-    display: flex;
-    justify-content: left;
-    flex-direction: column;
-    align-items: left;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 80px;
+    text-align: center;
 }
 .Project-title
 {
@@ -107,14 +114,76 @@ body
     margin-top: 5px;
 }
 
-div 
-{
-  padding-top: 50px;
-  padding-right: 30px;
-  padding-bottom: 50px;
-  padding-left: 80px;
+.project-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 0;
 }
 
+.project-card {
+    padding: 14px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    transition: 0.3s ease;
+    width: 230px;
+    flex: 0 0 230px;
+    box-sizing: border-box;
+
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.project-image,
+.project-gif 
+{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
+.project-gif {
+    display: none;
+}
+
+.project-card:hover .project-image {
+    display: none;
+}
+
+.project-card:hover .project-gif {
+    display: block;
+}
+
+.project-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    color: var(--color-text);
+    margin-bottom: 5px;
+}
+
+.project-role {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-text-secondary);
+    font-size: 14;
+}
+
+.project-year {
+    color: var(--color-primary);
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px var(--color-shadow);
+}
 
 :root {
   --color-bg: #FFFFFF;
