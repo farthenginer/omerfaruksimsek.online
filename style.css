@@ -1,0 +1,138 @@
+body
+{
+    background-color: var(--color-bg);
+}
+
+.Hello
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.Intro
+{
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    align-items: left;
+}
+.omer
+{
+    width: 300px;
+    border-radius: 200px;
+}
+.hi-text
+{
+    font-family:'Bebas Neue', sans-serif;
+    font-size: 64px;
+    color: var(--color-text);
+    margin: 2px 0 0 0;
+}
+.hi-text1
+{
+    font-family:'Bebas Neue', sans-serif;
+    font-size: 64px;
+    color: var(--color-primary);
+    margin: -8px 0 20px 0;
+}
+.hi-explained
+{
+    font-family:'Roboto', sans-serif;
+    font-size: 20px;
+    font-style:initial;
+    letter-spacing: 1px;
+    color: var(--color-text);
+    margin-top: 5px;
+}
+.cards {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 0;
+    margin-top: -10px;
+}
+
+.card {
+    padding: 18px 28px;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-button-bg);
+    border-width: 1px;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--color-button-bg);
+    margin: 0;
+}
+
+.card:hover {
+    background-color: var(--color-primary);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px var(--color-shadow);
+}
+
+.card:hover h3 {
+    color: white;
+}
+.hr01
+{
+    border: none;
+    height: 3px;
+    width: 80%;
+    background-image: radial-gradient(circle, var(--color-primary-hover) 1.5px, transparent 1.5px);
+    background-size: 12px 3px;
+    background-repeat: repeat-x;
+}
+.Projects
+{
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    align-items: left;
+}
+.Project-title
+{
+    font-family:'Bebas Neue', sans-serif;
+    font-size: 32px;
+    font-style:normal;
+    letter-spacing: 2px;
+    color: var(--color-primary-hover);
+    margin-top: 5px;
+}
+
+div 
+{
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+}
+
+
+:root {
+  --color-bg: #FFFFFF;
+  --color-surface: #F5F5F5;
+  --color-surface-hover: #EEEEEE;
+
+  --color-primary: #FF7A30;
+  --color-primary-hover: #E96820;
+  --color-primary-light: #FFF0E8;
+
+  --color-text: #1F1F1F;
+  --color-text-secondary: #555555;
+  --color-text-muted: #888888;
+
+  --color-border: #E5E5E5;
+
+  --color-button-bg: #FF7A30;
+  --color-button-text: #FFFFFF;
+
+  --color-shadow: rgba(0, 0, 0, 0.08);
+}
