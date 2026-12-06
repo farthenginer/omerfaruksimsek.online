@@ -1,6 +1,9 @@
-body
-{
+body {
     background-color: var(--color-bg);
+    background-image:
+        linear-gradient(var(--color-primary-light) 1px, transparent 1px),
+        linear-gradient(90deg, var(--color-primary-light) 1px, transparent 1px);
+    background-size: 32px 32px;
 }
 
 .Hello
@@ -29,14 +32,14 @@ body
 .hi-text
 {
     font-family:'Bebas Neue', sans-serif;
-    font-size: 64px;
+    font-size: 72px;
     color: var(--color-text);
     margin: 2px 0 0 0;
 }
 .hi-text1
 {
     font-family:'Bebas Neue', sans-serif;
-    font-size: 64px;
+    font-size: 100px;
     color: var(--color-primary);
     margin: -8px 0 20px 0;
 }
@@ -101,10 +104,20 @@ body
     display: block;
     width: 100%;
     box-sizing: border-box;
-    padding: 20px 80px;
-    text-align: center;
+    padding: 20px 40px;
+    text-align: left;
 }
 .Project-title
+{
+    font-family:'Bebas Neue', sans-serif;
+    font-size: 48px;
+    font-style:normal;
+    letter-spacing: 2px;
+    color: var(--color-text);
+    padding: 20px 25px;
+    margin-top: 5px;
+}
+.Project-main-title
 {
     font-family:'Bebas Neue', sans-serif;
     font-size: 32px;
@@ -112,79 +125,135 @@ body
     letter-spacing: 2px;
     color: var(--color-primary-hover);
     margin-top: 5px;
+    text-align: center;
 }
 
-.project-grid {
+.project-list {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 0 60px;
+}
+
+.project {
+    font-family: 'Roboto', sans-serif;
+    border-top: 2px solid var(--color-border);
+    padding-top: 30px;
+}
+
+.project-top {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 30px;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 20px 0;
+    align-items: baseline;
+    gap: 16px;
 }
 
-.project-card {
-    padding: 14px;
-    background: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 20px;
-    transition: 0.3s ease;
-    width: 230px;
-    flex: 0 0 230px;
-    box-sizing: border-box;
-
-    position: relative;
-    overflow: hidden;
-    cursor: pointer;
-}
-
-.project-image,
-.project-gif 
-{
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 14px;
-    display: block;
-}
-.project-gif {
-    display: none;
-}
-
-.project-card:hover .project-image {
-    display: none;
-}
-
-.project-card:hover .project-gif {
-    display: block;
+.project-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px;
+    color: var(--color-primary);
 }
 
 .project-name {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 26px;
+    font-size: 44px;
+    font-weight: 400;
+    letter-spacing: 1px;
     color: var(--color-text);
-    margin-bottom: 5px;
+    margin: 0;
 }
 
 .project-role {
-    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
     color: var(--color-text-secondary);
-    font-size: 14;
 }
 
-.project-year {
-    color: var(--color-primary);
-    font-family: 'Roboto', sans-serif;
+.project-summary {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.stat-box {
+    background-color: var(--color-surface);
+    border-radius: 12px;
+    padding: 14px 20px;
+}
+
+.stat-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 34px;
+    color: var(--color-primary-hover);
+    margin: 0;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin: 4px 0 0 0;
+}
+
+.placeholder-box {
+    background-color: var(--color-surface);
+    border-radius: 12px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    margin: 24px 0;
+}
+
+.project-image {
+    width: 100%;
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.project-points {
+    line-height: 1.7;
+    color: var(--color-text);
+}
+
+.tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    margin-top: 24px;
+}
+
+.tags li {
+    padding: 6px 14px;
+    border: 1px solid var(--color-primary);
+    border-radius: 999px;
+    font-size: 13px;
     font-weight: 700;
+    color: var(--color-primary-hover);
 }
 
-.project-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px var(--color-shadow);
+.small .project-number {
+    font-size: 40px;
 }
 
+.small .project-name {
+    font-size: 32px;
+}
+
+.small .project-summary {
+    font-size: 15px;
+}
+
+.small .placeholder-box {
+    height: 200px;
+}
 :root {
   --color-bg: #FFFFFF;
   --color-surface: #F5F5F5;
