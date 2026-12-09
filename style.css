@@ -61,6 +61,7 @@ body {
     margin-top: -10px;
 }
 
+
 .card {
     padding: 18px 28px;
     background-color: var(--color-bg);
@@ -69,6 +70,25 @@ body {
     border-radius: 24px;
     cursor: pointer;
     transition: all 0.3s ease;
+}
+
+.track {
+    padding: 18px 28px;
+    background-color: var(--color-button-bg);
+    border: 1px solid var(--color-button-bg);
+    border-width: 1px;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.track h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--color-button-text);
+    margin: 0;
 }
 
 .card h3 {
@@ -129,7 +149,7 @@ body {
 }
 
 .project-list {
-    max-width: 960px;
+    max-width: 1060px;
     margin: 0 auto;
     padding: 24px 0 60px;
 }
@@ -200,9 +220,9 @@ body {
 }
 
 .placeholder-box {
-    background-color: var(--color-surface);
+    background-color: var();
     border-radius: 12px;
-    height: 300px;
+    height: 1200px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -212,10 +232,12 @@ body {
 
 .project-image {
     width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    display: block;
     border-radius: 12px;
-    margin: 24px 0;
+    margin: 24px auto;
 }
-
 .project-points {
     line-height: 1.7;
     color: var(--color-text);
@@ -253,6 +275,41 @@ body {
 
 .small .placeholder-box {
     height: 200px;
+}
+
+.crew {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    background-color: var(--color-primary-light);
+    border: 1px solid var(--color-primary-light);
+    border-radius: 50px;
+    width: fit-content;
+}
+
+.person {
+    width: 22px;
+}
+
+.person-label {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-primary-hover);
+    margin: 0;
+}
+.bcdiag01
+{
+    width: 900px;
+}
+.tarihdiag01
+{
+    width: 900px;
+}
+.tikdiag01
+{
+    width: 900px;
 }
 :root {
   --color-bg: #FFFFFF;
