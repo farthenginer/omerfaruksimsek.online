@@ -218,18 +218,49 @@ body {
     color: var(--color-text-muted);
     margin: 4px 0 0 0;
 }
-
 .placeholder-box {
     background-color: var();
     border-radius: 12px;
-    height: 1200px;
+    height: 1020px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: var(--color-text-muted);
     margin: 24px 0;
 }
+.placeholder-box-bikecar {
+    background-color: var();
+    border-radius: 12px;
+    min-height: 0;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    margin: 24px 0;
+    padding: 0;
+}
+.placeholder-box-bikecar-image {
+    background-color: var();
+    border-radius: 12px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    margin:0;
+}
 
+.placeholder-box-mikeyengine-image {
+    background-color: var();
+    border-radius: 12px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    margin:0;
+}
 .project-image {
     width: 100%;
     max-height: 450px;
@@ -301,7 +332,12 @@ body {
 }
 .bcdiag01
 {
-    width: 900px;
+    width: 1060px;
+}
+.bcpics
+{
+    width: 530px;
+    border-radius: 12px;
 }
 .tarihdiag01
 {
@@ -311,6 +347,205 @@ body {
 {
     width: 900px;
 }
+.echodiag01
+{
+    width: 900px;
+}
+
+.mikpic02
+{
+    width: 600px;
+    border-radius: 12px;
+}
+
+.slider {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.slider-images {
+    display: flex;
+    width: 300%;
+    height: 100%;
+
+    animation: slide 12s infinite;
+}
+
+.slider-images img {
+    width: 33.333%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+@keyframes slide {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(0);
+    }
+
+    33% {
+        transform: translateX(-33.333%);
+    }
+
+    58% {
+        transform: translateX(-33.333%);
+    }
+
+    66% {
+        transform: translateX(-66.666%);
+    }
+
+    91% {
+        transform: translateX(-66.666%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+.media-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    margin: 0;
+}
+
+.media-video {
+    height: 460px;
+    flex-shrink: 0;
+}
+
+.media-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+}
+
+.media-gif {
+    flex: 1;
+    min-width: 0;
+}
+
+.media-gif img {
+    width: 100%;
+    max-height: 560px;
+    object-fit: contain;
+    display: block;
+    border-radius: 12px;
+}
+
+.bc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+}
+
+.bcpics {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+
+.mikpic01 {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.mikey-pictures {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 24px 0;
+}
+
+.mikpic03 {
+    width: 32%;
+    border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+    .mikpic03 {
+        width: 100%;
+    }
+}
+
+
+.mikey-slider {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.mikey-slider-images {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: mikey-slide 12s infinite;
+}
+
+.mikey-slider-images img {
+    width: 33.333%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@keyframes mikey-slide {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(0);
+    }
+
+    33% {
+        transform: translateX(-33.333%);
+    }
+
+    58% {
+        transform: translateX(-33.333%);
+    }
+
+    66% {
+        transform: translateX(-66.666%);
+    }
+
+    91% {
+        transform: translateX(-66.666%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+
 :root {
   --color-bg: #FFFFFF;
   --color-surface: #F5F5F5;
